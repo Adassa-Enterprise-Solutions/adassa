@@ -8,7 +8,7 @@
 }
 
 @media (max-width:1279px) {
-     header {
+    header {
         position: sticky;
         top: 0;
         background-color: var(--theme-header-color);
@@ -72,5 +72,235 @@
 @media (max-width:480px) {
     .main-img {
         width: 100%;
+    }
+}
+
+
+/* ============================================================
+   ADASSA CORPORATE NAVIGATION AND FOOTER
+   ============================================================ */
+
+@media (max-width: 1100px) {
+    .corporate-nav {
+        position: relative;
+        min-height: 74px;
+    }
+
+    .nav-toggle {
+        display: block;
+    }
+
+    .primary-navigation {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        padding: 1rem 2.4rem 2rem;
+        background: #ffffff;
+        border-top: 1px solid #e8edf3;
+        box-shadow: 0 8px 12px rgb(0 0 0 / 8%);
+    }
+
+    .primary-navigation.is-open {
+        display: block;
+    }
+
+    .primary-navigation ul {
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+    }
+
+    .primary-navigation a {
+        padding: 1.2rem 0;
+        border-bottom: 1px solid #edf1f6;
+        font-size: 1.5rem;
+    }
+
+    .footer-main {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .corporate-nav {
+        padding: 0 1.5rem;
+    }
+
+    .brand-name {
+        font-size: 1.8rem;
+    }
+
+    .brand-name small {
+        font-size: 0.9rem;
+    }
+
+    .footer-main {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+        padding-top: 4rem;
+        padding-bottom: 3rem;
+    }
+
+    .site-footer {
+        margin-top: 5rem;
+    }
+}
+
+
+/* ============================================================
+   ADASSA CORPORATE HOMEPAGE RESPONSIVENESS
+   Phase 2.3
+   ============================================================ */
+
+@media (max-width: 900px) {
+
+    .corporate-hero {
+        padding: 7rem 0;
+    }
+
+    .corporate-hero .hero-content {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .hero-copy {
+        text-align: center;
+    }
+
+    .hero-copy h1,
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-visual {
+        min-height: 340px;
+    }
+
+    .capability-grid {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+
+    .ventures-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .corporate-home .corporate-container {
+        padding-left: 1.8rem;
+        padding-right: 1.8rem;
+    }
+
+    .corporate-hero {
+        padding: 6rem 0 4rem;
+    }
+
+    .hero-copy h1 {
+        font-size: 3.8rem;
+    }
+
+    .hero-description {
+        font-size: 1.6rem;
+    }
+
+    .hero-actions {
+        flex-direction: column;
+    }
+
+    .hero-actions .corporate-button {
+        width: 100%;
+    }
+
+    .hero-visual {
+        min-height: 290px;
+        transform: scale(0.85);
+        margin: -1rem 0;
+    }
+
+    .orbit-one {
+        width: 300px;
+        height: 300px;
+    }
+
+    .orbit-two {
+        width: 220px;
+        height: 220px;
+    }
+
+    .corporate-section {
+        padding: 6rem 0;
+    }
+
+    .section-heading h2,
+    .capability-intro h2,
+    .research-content h2,
+    .engagement-content h2 {
+        font-size: 3rem;
+    }
+
+    .about-content p {
+        font-size: 1.6rem;
+    }
+
+    .capability-details {
+        padding: 2.5rem 2rem;
+    }
+
+    .ventures-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .venture-card {
+        min-height: 270px;
+        padding: 2.5rem;
+    }
+
+    .corporate-engagement {
+        padding: 6rem 0;
+    }
+}
+
+
+/* CORPORATE DETAIL PAGES */
+
+@media (max-width: 767px) {
+    .corporate-page-header {
+        padding: 6rem 0 5rem;
+    }
+
+    .corporate-page-header h1 {
+        font-size: 3.4rem;
+    }
+
+    .corporate-page-intro {
+        font-size: 1.6rem;
+    }
+
+    .corporate-page-body {
+        padding: 4rem 0 6rem;
+    }
+
+    .corporate-detail-section {
+        margin-bottom: 4rem;
+    }
+
+    .corporate-detail-section h2 {
+        font-size: 2.6rem;
+    }
+
+    .corporate-detail-section p,
+    .corporate-detail-list li {
+        font-size: 1.6rem;
     }
 }

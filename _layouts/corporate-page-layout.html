@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+    {% include head.html %}
+    <body>
+        {% include header.html %}
+
+        <main id="main-content" class="corporate-home corporate-page">
+            <section class="corporate-page-header">
+                <div class="corporate-container">
+                    <p class="section-eyebrow">{{ page.eyebrow | escape }}</p>
+                    <h1>{{ page.title | escape }}</h1>
+                    <p class="corporate-page-intro">{{ page.intro | escape }}</p>
+                </div>
+            </section>
+
+            <div class="corporate-page-body">
+                <div class="corporate-container">
+                    {{ content }}
+                </div>
+            </div>
+        </main>
+
+        {% include footer.html %}
+    </body>
+</html>

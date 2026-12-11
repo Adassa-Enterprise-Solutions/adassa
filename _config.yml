@@ -1,29 +1,45 @@
+
+# ============================================================
+# ADASSA ENTERPRISE SOLUTIONS
+# Corporate Website Configuration
+# ============================================================
+
 # Company Information
-company_name: Adassa
+company_name: ADASSA Enterprise Solutions
 copyright: D P Bennett & Associates Ltd.
 domain_name: adassa.com.jm
 address_line: Kingston
 country: Jamaica
 company_email: mail@adassa.com.jm
-description: This is the Adassa Enterprise Solutions website.
-meta_description: business management system, engineering, information technology, personal development, personal products
+
+description: >-
+  ADASSA Enterprise Solutions delivers engineering, enterprise
+  technology, and innovation and research solutions.
+
+meta_description: >-
+  ADASSA Enterprise Solutions is a Jamaican enterprise focused on
+  engineering, enterprise technology, innovation, and research.
 
 # Site Information
-title: Adassa
+title: ADASSA Enterprise Solutions
 author: Desmond Bennett
 baseurl: ""
 url: https://adassa.com.jm
 permalink: pretty
+
+# Branding
+logo: /assets/media/logo.svg
 
 # Social Links
 facebook_link: https://www.facebook.com/desmondpbennett
 twitter_link: https://twitter.com/DPB_and_A
 github_link: https://github.com/Adassa-Enterprise-Solutions/
 
+# Existing Discussion Settings
 disqus: false
 disqus_shortname: adassa
 
-# Build settings
+# Build Settings
 markdown: kramdown
 
 plugins:
@@ -34,8 +50,8 @@ plugins:
   - jekyll-paginate-v2
   - jekyll-disqus
 
+# Jekyll Admin
 jekyll_admin:
   hidden_links:
     - configuration
-  homepage: "pages"  
-  
+  homepage: "pages"

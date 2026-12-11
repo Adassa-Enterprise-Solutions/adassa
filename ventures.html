@@ -1,0 +1,54 @@
+---
+layout: corporate-page-layout
+title: Our Ventures
+description: Discover the ADASSA ecosystem, including commerce, learning, financial services and future engineering and technology initiatives.
+permalink: /ventures/
+eyebrow: THE ADASSA ECOSYSTEM
+intro: Building initiatives across enterprise, learning, commerce and technology.
+---
+
+<section class="corporate-detail-section">
+    <h2>Our enterprise ecosystem</h2>
+
+    <p>
+        Our ventures extend the ADASSA vision into distinct areas of
+        enterprise, learning and innovation. Each initiative has its
+        own focus while contributing to the broader ADASSA ecosystem.
+    </p>
+</section>
+
+<section class="ventures-grid corporate-ventures-grid">
+    {% for venture in site.data.ventures %}
+    {% if venture.show_on_homepage %}
+    <article class="venture-card">
+        <div class="venture-number">{{ venture.number | escape }}</div>
+        <h3>{{ venture.name | escape }}</h3>
+        <p>{{ venture.description | escape }}</p>
+
+        {% if venture.url and venture.url != "" %}
+        <a
+            href="{{ venture.url | escape }}"
+            {% if venture.external %}
+            target="_blank"
+            rel="noopener noreferrer"
+            {% endif %}
+            >
+            {{ venture.link_label | default: venture.name | escape }}
+            <span aria-hidden="true">→</span>
+        </a>
+        {% elsif venture.status == "in_development" %}
+        <span class="venture-status">In development</span>
+        {% endif %}
+    </article>
+    {% endif %}
+    {% endfor %}
+</section>
+
+<section class="corporate-detail-section">
+    <h2>Looking ahead</h2>
+
+    <p>
+        Further engineering, software and technology initiatives
+        will form part of the ADASSA ecosystem as it grows.
+    </p>
+</section>

@@ -1,0 +1,36 @@
+- id: store
+  number: "01"
+  name: ADASSA Store
+  description: >-
+    An online commerce initiative connecting customers
+    with products and shopping opportunities.
+  url: https://store.adassa.com.jm/
+  link_label: Visit ADASSA Store
+  status: active
+  show_on_homepage: true
+  external: true
+
+- id: academy
+  number: "02"
+  name: ADASSA Academy
+  description: >-
+    A learning and development initiative supporting
+    knowledge acquisition and personal and professional
+    development.
+  url: https://academy.adassa.com.jm/
+  link_label: Visit ADASSA Academy
+  status: active
+  show_on_homepage: true
+  external: true
+
+- id: finance
+  number: "03"
+  name: ADASSA Finance
+  description: >-
+    A developing initiative exploring financial
+    products and accessible digital financial services.
+  url: ""
+  link_label: ""
+  status: in_development
+  show_on_homepage: true
+  external: false

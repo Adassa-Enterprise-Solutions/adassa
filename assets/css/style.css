@@ -551,7 +551,7 @@ footer .bi-youtube {
 }
 
 .section-heading {
-  color: whitesmoke !important;  
+    color: whitesmoke !important;
 }
 
 .custom-navbar {
@@ -564,4 +564,852 @@ footer .bi-youtube {
 
 .container-top-spacing {
     margin-top: 2em;
+}
+
+
+/* ============================================================
+   ADASSA CORPORATE HEADER
+   ============================================================ */
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: #ffffff;
+    border-bottom: 1px solid #e8edf3;
+    box-shadow: 0 2px 12px rgb(0 0 0 / 4%);
+}
+
+.corporate-nav {
+    max-width: 1440px;
+    min-height: 82px;
+    margin: 0 auto;
+    padding: 0 2.4rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+}
+
+.corporate-brand,
+.footer-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 1rem;
+    text-decoration: none;
+}
+
+.corporate-brand img,
+.footer-logo img {
+    width: 44px;
+    height: 44px;
+    object-fit: contain;
+}
+
+.brand-name {
+    display: flex;
+    flex-direction: column;
+    color: #003399;
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.brand-name small {
+    margin-top: 0.3rem;
+    color: #526174;
+    font-size: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+}
+
+.primary-navigation ul {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.primary-navigation a {
+    display: block;
+    padding: 1rem 0.2rem;
+    color: #26364a;
+    font-size: 1.3rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.primary-navigation a:hover,
+.primary-navigation a:focus-visible {
+    color: #0066cc;
+}
+
+.nav-toggle {
+    display: none;
+    width: 44px;
+    height: 44px;
+    padding: 0.8rem;
+    border: 1px solid #d8e0eb;
+    border-radius: 6px;
+    background: #ffffff;
+    cursor: pointer;
+}
+
+.nav-toggle span {
+    display: block;
+    height: 2px;
+    margin: 4px 0;
+    background: #003399;
+}
+
+#primary-navigation[hidden] {
+    display: none !important;
+}
+
+/* ============================================================
+   ADASSA CORPORATE FOOTER
+   ============================================================ */
+
+.site-footer {
+    margin-top: 8rem;
+    background: #f3f7fc;
+    color: #26364a;
+}
+
+.footer-main {
+    display: grid;
+    grid-template-columns: 1.5fr repeat(4, 1fr);
+    gap: 3rem;
+    padding-top: 6rem;
+    padding-bottom: 5rem;
+}
+
+.footer-brand p {
+    max-width: 30rem;
+    margin-top: 1.8rem;
+    color: #526174;
+    font-size: 1.4rem;
+    line-height: 1.7;
+}
+
+.footer-logo {
+    color: #003399;
+    font-size: 1.6rem;
+    font-weight: 700;
+}
+
+.footer-logo:hover {
+    color: #0066cc;
+    text-decoration: none;
+}
+
+.footer-brand .footer-location {
+    font-weight: 600;
+}
+
+.footer-column h2 {
+    margin-bottom: 1.8rem;
+    color: #003399;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.footer-column ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.footer-column li {
+    padding: 0.5rem 0;
+    font-size: 1.3rem;
+}
+
+.footer-column a {
+    color: #526174;
+    text-decoration: none;
+}
+
+.footer-column a:hover,
+.footer-column a:focus-visible {
+    color: #0066cc;
+    text-decoration: underline;
+}
+
+.footer-bottom {
+    padding: 2rem 0;
+    border-top: 1px solid #dce4ee;
+    background: #eaf0f8;
+}
+
+.footer-bottom p {
+    margin: 0;
+    color: #526174;
+    font-size: 1.2rem;
+}
+
+.footer-bottom a {
+    color: #003399;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+
+/* ============================================================
+   ADASSA CORPORATE HOMEPAGE
+   Phase 2.3
+   ============================================================ */
+
+.corporate-home {
+    --corporate-navy: #102746;
+    --corporate-blue: #174c7e;
+    --corporate-teal: #12a89d;
+    --corporate-light: #f3f7fb;
+    --corporate-muted: #607087;
+
+    font-size: 1.6rem;
+    line-height: 1.7;
+    color: var(--corporate-navy);
+}
+
+.corporate-home .corporate-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-left: 2.4rem;
+    padding-right: 2.4rem;
+}
+
+.corporate-home h1,
+.corporate-home h2,
+.corporate-home h3,
+.corporate-home p {
+    color: inherit;
+}
+
+.corporate-home h1,
+.corporate-home h2,
+.corporate-home h3 {
+    line-height: 1.2;
+}
+
+.corporate-home a {
+    text-decoration: none !important;
+}
+
+
+/* HERO */
+
+.corporate-hero {
+    position: relative;
+    overflow: hidden;
+    padding: 9rem 0;
+    color: #ffffff;
+    background:
+        radial-gradient(circle at 80% 20%,
+        rgb(32 112 153 / 35%), transparent 35%),
+        linear-gradient(120deg, #102746, #173f67 75%, #126b78);
+}
+
+.corporate-hero .hero-content {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: center;
+    gap: 5rem;
+}
+
+.corporate-hero .section-eyebrow {
+    color: #69d8cc;
+}
+
+.section-eyebrow {
+    margin-bottom: 1.8rem;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 0.18em;
+}
+
+.hero-copy h1 {
+    max-width: 680px;
+    margin-bottom: 2.5rem;
+    color: #ffffff;
+    font-size: clamp(3.8rem, 5.2vw, 6.2rem);
+    font-weight: 700;
+    letter-spacing: -0.04em;
+}
+
+.hero-copy h1 span {
+    display: block;
+    color: #69d8cc;
+}
+
+.hero-description {
+    max-width: 620px;
+    margin-bottom: 3.2rem;
+    color: #e0eaf3 !important;
+    font-size: 1.8rem;
+    line-height: 1.8;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.corporate-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 5rem;
+    padding: 1.2rem 2.5rem;
+    border-radius: 5px;
+    font-size: 1.5rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease,
+        color 0.2s ease,
+        border-color 0.2s ease;
+}
+
+.primary-button {
+    color: #102746 !important;
+    background: #69d8cc;
+}
+
+.primary-button:hover {
+    color: #102746 !important;
+    background: #ffffff;
+}
+
+.secondary-button {
+    color: #ffffff !important;
+    border: 1px solid rgb(255 255 255 / 65%);
+    background: transparent;
+}
+
+.secondary-button:hover {
+    color: #102746 !important;
+    background: #ffffff;
+}
+
+
+/* HERO VISUAL */
+
+.hero-visual {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 390px;
+}
+
+.hero-visual-orbit {
+    position: absolute;
+    border: 1px solid rgb(255 255 255 / 20%);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    width: 340px;
+    height: 340px;
+}
+
+.orbit-two {
+    width: 250px;
+    height: 250px;
+}
+
+.hero-visual-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 190px;
+    height: 190px;
+    border: 1px solid rgb(255 255 255 / 35%);
+    border-radius: 50%;
+    background: rgb(255 255 255 / 10%);
+    box-shadow: 0 15px 50px rgb(0 0 0 / 15%);
+}
+
+.hero-monogram {
+    color: #69d8cc;
+    font-size: 6rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+.hero-visual-content p {
+    margin: 0.8rem 0 0;
+    color: #ffffff;
+    font-size: 1.8rem;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+}
+
+.hero-visual-content > span:last-child {
+    color: #dce8f0;
+    font-size: 1rem;
+}
+
+.hero-focus {
+    position: absolute;
+    z-index: 3;
+    padding: 0.9rem 1.5rem;
+    border: 1px solid rgb(255 255 255 / 25%);
+    border-radius: 5px;
+    color: #ffffff;
+    background: #173d5b;
+    font-size: 1.3rem;
+    font-weight: 600;
+    box-shadow: 0 5px 20px rgb(0 0 0 / 15%);
+}
+
+.focus-engineering {
+    top: 7%;
+    left: 8%;
+}
+
+.focus-technology {
+    top: 42%;
+    right: 0;
+}
+
+.focus-innovation {
+    bottom: 7%;
+    left: 12%;
+}
+
+
+/* GENERAL SECTIONS */
+
+.corporate-section {
+    padding: 8rem 0;
+    scroll-margin-top: 10rem;
+}
+
+.section-heading {
+    max-width: 760px;
+    margin: 0 auto 4rem;
+    text-align: center;
+}
+
+.section-heading .section-eyebrow {
+    color: var(--corporate-teal);
+}
+
+.section-heading h2 {
+    margin-bottom: 1.8rem;
+    color: var(--corporate-navy);
+    font-size: clamp(3rem, 4vw, 4.4rem);
+    font-weight: 700;
+}
+
+.section-heading > p:last-child {
+    color: var(--corporate-muted);
+}
+
+
+/* ABOUT */
+
+.about-section {
+    background: #ffffff;
+}
+
+.about-content {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.about-content p {
+    margin-bottom: 2rem;
+    color: var(--corporate-muted);
+    font-size: 1.75rem;
+    line-height: 1.9;
+}
+
+
+/* CAPABILITIES */
+
+.capability-section {
+    background: var(--corporate-light);
+}
+
+.technology-section {
+    background: #ffffff;
+}
+
+.capability-grid {
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 8rem;
+    align-items: center;
+}
+
+.capability-intro .section-eyebrow,
+.capability-details h3 {
+    color: var(--corporate-teal);
+}
+
+.capability-intro h2,
+.research-content h2 {
+    margin-bottom: 2rem;
+    color: var(--corporate-navy);
+    font-size: clamp(3rem, 4vw, 4.2rem);
+    font-weight: 700;
+}
+
+.capability-intro > p:last-child,
+.research-content > p:not(.section-eyebrow) {
+    color: var(--corporate-muted);
+    line-height: 1.9;
+}
+
+.capability-details {
+    padding: 3.5rem;
+    border: 1px solid #e5ebf2;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 10px 35px rgb(16 39 70 / 5%);
+}
+
+.capability-details h3 {
+    margin-bottom: 2rem;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.capability-list {
+    margin: 0;
+    padding: 0;
+}
+
+.capability-list li {
+    position: relative;
+    margin-bottom: 1.5rem;
+    padding-left: 2.5rem;
+    color: var(--corporate-muted);
+    line-height: 1.6;
+}
+
+.capability-list li::before {
+    position: absolute;
+    top: 0;
+    left: 0;
+    color: var(--corporate-teal);
+    content: "✓";
+    font-weight: 700;
+}
+
+
+/* INNOVATION AND RESEARCH */
+
+.research-section {
+    color: #ffffff;
+    background: var(--corporate-navy);
+}
+
+.research-content {
+    max-width: 850px;
+}
+
+.research-content .section-eyebrow {
+    color: #69d8cc;
+}
+
+.research-content h2 {
+    color: #ffffff;
+}
+
+.research-content > p:not(.section-eyebrow) {
+    color: #dce6f0;
+    font-size: 1.7rem;
+}
+
+
+/* VENTURES */
+
+.ventures-section {
+    background: var(--corporate-light);
+}
+
+.ventures-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2.5rem;
+}
+
+.venture-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 310px;
+    padding: 3rem;
+    border: 1px solid #e3eaf1;
+    border-radius: 8px;
+    background: #ffffff;
+    box-shadow: 0 8px 25px rgb(16 39 70 / 4%);
+}
+
+.venture-number {
+    margin-bottom: 2rem;
+    color: var(--corporate-teal);
+    font-size: 1.4rem;
+    font-weight: 700;
+    letter-spacing: 0.1em;
+}
+
+.venture-card h3 {
+    margin-bottom: 1.5rem;
+    color: var(--corporate-navy);
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.venture-card p {
+    flex-grow: 1;
+    margin-bottom: 2rem;
+    color: var(--corporate-muted);
+    line-height: 1.8;
+}
+
+.venture-card a {
+    color: var(--corporate-blue) !important;
+    font-weight: 600;
+}
+
+.venture-card a:hover {
+    color: var(--corporate-teal) !important;
+}
+
+.venture-card a span {
+    padding-left: 0.5rem;
+}
+
+.venture-status {
+    align-self: flex-start;
+    padding: 0.5rem 1rem;
+    border-radius: 3px;
+    color: #526579;
+    background: #eaf0f5;
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.future-ventures {
+    margin: 3rem auto 0;
+    color: var(--corporate-muted);
+    text-align: center;
+}
+
+
+/* CORPORATE ENGAGEMENT */
+
+.corporate-engagement {
+    padding: 8rem 0;
+    color: #ffffff;
+    background: linear-gradient(120deg, #174c7e, #102746);
+}
+
+.engagement-content {
+    text-align: center;
+}
+
+.engagement-content .section-eyebrow {
+    color: #69d8cc;
+}
+
+.engagement-content h2 {
+    margin-bottom: 2rem;
+    color: #ffffff;
+    font-size: clamp(3rem, 4vw, 4.4rem);
+    font-weight: 700;
+}
+
+.engagement-content p:not(.section-eyebrow) {
+    max-width: 720px;
+    margin: 0 auto 3rem;
+    color: #e0eaf3;
+    font-size: 1.7rem;
+    line-height: 1.8;
+}
+
+.engagement-button {
+    color: #102746 !important;
+    background: #69d8cc;
+}
+
+.engagement-button:hover {
+    color: #102746 !important;
+    background: #ffffff;
+}
+
+
+/* KEYBOARD ACCESSIBILITY */
+
+.corporate-home a:focus-visible {
+    outline: 3px solid var(--corporate-teal);
+    outline-offset: 4px;
+}
+
+.corporate-page-header {
+    padding: 8rem 0 7rem;
+    color: #ffffff;
+    background: linear-gradient(120deg, #174c7e, #102746);
+}
+
+.corporate-page-header .section-eyebrow {
+    color: #69d8cc;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+}
+
+.corporate-page-header h1 {
+    max-width: 900px;
+    margin-bottom: 2rem;
+    color: #ffffff;
+    font-size: clamp(3.6rem, 5vw, 5.4rem);
+    font-weight: 700;
+}
+
+.corporate-page-intro {
+    max-width: 850px;
+    margin: 0;
+    color: #dce6f0;
+    font-size: 1.9rem;
+    line-height: 1.8;
+}
+
+.corporate-page-body {
+    padding: 6rem 0 8rem;
+    background: #ffffff;
+}
+
+.corporate-detail-section {
+    max-width: 900px;
+    margin: 0 auto 5rem;
+}
+
+.corporate-detail-section h2 {
+    margin-bottom: 2rem;
+    color: var(--corporate-navy);
+    font-size: clamp(2.5rem, 3.5vw, 3.4rem);
+    font-weight: 700;
+}
+
+.corporate-detail-section p,
+.corporate-detail-list li {
+    color: var(--corporate-muted);
+    font-size: 1.7rem;
+    line-height: 1.9;
+}
+
+.corporate-detail-section p {
+    margin-bottom: 2rem;
+}
+
+.corporate-detail-list {
+    padding-left: 2.5rem;
+}
+
+.corporate-detail-list li {
+    margin-bottom: 1rem;
+}
+
+.corporate-detail-card {
+    max-width: 900px;
+    margin: 0 auto 5rem;
+}
+
+.corporate-detail-card h2 {
+    color: var(--corporate-navy);
+    font-size: 2.2rem;
+    font-weight: 700;
+}
+
+.corporate-ventures-grid {
+    margin-bottom: 5rem;
+}
+
+/* CORPORATE HOMEPAGE DETAIL LINKS */
+
+.corporate-text-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    margin-top: 1.5rem;
+    color: var(--corporate-blue);
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.corporate-text-link:hover {
+    color: var(--corporate-teal);
+}
+
+.corporate-text-link:focus-visible {
+    outline: 3px solid var(--corporate-teal);
+    outline-offset: 4px;
+}
+
+.research-content .corporate-text-link {
+    color: #69d8cc;
+}
+
+.research-content .corporate-text-link:hover {
+    color: #ffffff;
+}
+
+/* CORPORATE DETAIL PAGE TYPOGRAPHY */
+
+.corporate-page .corporate-page-header .section-eyebrow {
+    color: #69d8cc;
+}
+
+.corporate-page .corporate-page-header h1 {
+    color: #ffffff;
+}
+
+.corporate-page .corporate-page-header .corporate-page-intro {
+    color: #dce6f0;
+}
+
+.corporate-page .corporate-page-body {
+    color: var(--corporate-navy);
+}
+
+.corporate-page .corporate-detail-section h2 {
+    color: var(--corporate-navy);
+}
+
+.corporate-page .corporate-detail-section p,
+.corporate-page .corporate-detail-list li {
+    color: var(--corporate-muted);
+}
+
+.corporate-page .corporate-detail-card h2 {
+    color: var(--corporate-navy);
+}
+
+.corporate-page .corporate-detail-card p {
+    color: var(--corporate-muted);
+}
+
+/* ACTIVE CORPORATE NAVIGATION */
+
+.primary-navigation a.active,
+.primary-navigation a[aria-current="page"] {
+    color: #0057a8;
+    font-weight: 700;
+    text-decoration: underline;
+    text-decoration-color: #16a89a;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 0.45em;
 }

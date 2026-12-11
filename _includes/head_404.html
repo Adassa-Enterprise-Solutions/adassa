@@ -1,34 +1,47 @@
-<head>  
-    <title>{{ page.title }}</title>
+<head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="robots" content="noindex">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="{{ page.description }}" />    
-    <meta property="og:title" content="{{ page.title | escape }}" />
-    <meta property="og:type" content="article" />
-    <meta property="og:url" content="{{ page.url | absolute_url }}" />
-    <meta property="og:image" content="{{ page.image | absolute_url }}" />
-    <meta property="og:description" content="{{ page.description | escape }}" />
-    <meta property="og:site_name" content="{{ site.title }}" />
-    <meta property="fb:app_id" content="2253948921630190" />
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="{{ page.title | escape }}" />
-    <meta name="twitter:description" content="{{ page.description | escape }}" />
-    <meta name="twitter:image" content="{{ page.image | absolute_url }}" />    
+    <meta name="robots" content="noindex, nofollow">
+
+    {% assign page_title = page.title | default: "Page Not Found | " | append: site.title %}
+    {% assign page_description = page.description | default: site.description %}
+
+    <title>{{ page_title | escape }}</title>
+
+    <meta name="description" content="{{ page_description | strip_newlines | escape }}">
+    <meta name="author" content="{{ site.author | escape }}">
+    <meta name="theme-color" content="#003399">
+
     <link rel="canonical" href="{{ page.url | absolute_url }}">
-    <link rel="icon" href="/assets/media/logo.svg" type="image/x-icon">
-    <link rel="stylesheet" href="/assets/css/style.css">
-    <link rel="stylesheet" href="/assets/css/responsive.css">  
-    <!-- Google tag (gtag.js) -->
+
+    <link rel="icon" href="{{ site.logo | relative_url }}" type="image/svg+xml">
+
+    <meta property="og:title" content="{{ page_title | escape }}">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="{{ page.url | absolute_url }}">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    <meta property="og:description" content="{{ page_description | strip_newlines | escape }}">
+
+    <meta property="fb:app_id" content="2253948921630190">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ page_title | escape }}">
+    <meta name="twitter:description" content="{{ page_description | strip_newlines | escape }}">
+
+    <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/responsive.css' | relative_url }}">
+
+    <!-- Google Analytics 4 -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-VFVKEYTVDM"></script>
     <script>
-        window.dataLayer = window.dataLayer || [];
-        function gtag() {
-            dataLayer.push(arguments);
-        }
-        gtag('js', new Date());
+window.dataLayer = window.dataLayer || [];
 
-        gtag('config', 'G-VFVKEYTVDM');
+function gtag() {
+    dataLayer.push(arguments);
+}
+
+gtag('js', new Date());
+gtag('config', 'G-VFVKEYTVDM');
     </script>
 </head>

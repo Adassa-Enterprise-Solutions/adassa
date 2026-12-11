@@ -1,15 +1,264 @@
 ---
 layout: home-layout
-title: Adassa | Home & Office Solutions for Modern Living.
-description: Discover Adassa – your destination for innovation, quality, and excellence. Explore our products and see how we can make a difference for you!
+title: ADASSA Enterprise Solutions | Engineering, Technology & Innovation
+description: ADASSA Enterprise Solutions brings together engineering, enterprise technology, and innovation and research to develop practical solutions from Jamaica to the wider world.
 ---
 
-<section class="introduction">
-    <div class="intro-section container">
-        <div class="description">
-            <h1 class="tag-line">We focus on offering great products and services 
-                for your personal and business needs.
-            </h1>           
+<div class="corporate-home">
+
+    <!-- CORPORATE HERO -->
+    <section class="corporate-hero">
+        <div class="corporate-container hero-content">
+
+            <div class="hero-copy">
+                <p class="section-eyebrow">ENGINEERING • TECHNOLOGY • INNOVATION</p>
+
+                <h1>
+                    Engineering ideas.
+                    <span>Enabling enterprise.</span>
+                    Advancing possibilities.
+                </h1>
+
+                <p class="hero-description">
+                    ADASSA Enterprise Solutions brings together engineering
+                    expertise, enterprise technology and innovative thinking
+                    to develop practical solutions for businesses and
+                    communities.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="corporate-button primary-button"
+                       href="#about">
+                        Discover ADASSA
+                    </a>
+
+                    <a class="corporate-button secondary-button"
+                       href="/contact">
+                        Contact Us
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual" role="img" aria-label="ADASSA's three areas of focus: engineering, technology and innovation">
+                <div class="hero-visual-orbit orbit-one"></div>
+                <div class="hero-visual-orbit orbit-two"></div>
+
+                <div class="hero-visual-content">
+                    <span class="hero-monogram">A</span>
+                    <p>ADASSA</p>
+                    <span>Enterprise Solutions</span>
+                </div>
+
+                <div class="hero-focus focus-engineering">
+                    Engineering
+                </div>
+
+                <div class="hero-focus focus-technology">
+                    Technology
+                </div>
+
+                <div class="hero-focus focus-innovation">
+                    Innovation
+                </div>
+            </div>
+
         </div>
-    </div>
-</section>
+    </section>
+
+
+    <!-- ABOUT ADASSA -->
+    <section class="corporate-section about-section" id="about">
+        <div class="corporate-container">
+
+            <div class="section-heading">
+                <p class="section-eyebrow">WHO WE ARE</p>
+                <h2>Building solutions. Creating opportunities.</h2>
+            </div>
+
+            <div class="about-content">
+                <p>
+                    ADASSA Enterprise Solutions is a Jamaican enterprise
+                    focused on engineering, enterprise technology, and
+                    innovation and research.
+                </p>
+
+                <p>
+                    Our approach connects sound engineering principles
+                    with practical software development and emerging
+                    technologies. We aim to create solutions that address
+                    real-world needs and support sustainable enterprise
+                    development.
+                </p>
+
+                <p>
+                    From Jamaica, our ambition is to contribute to the
+                    advancement of businesses, institutions and communities
+                    across the Caribbean and beyond.
+                </p>
+
+                <a class="corporate-text-link" href="/about/">
+                    Discover ADASSA
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- CAPABILITIES -->
+    {% for capability in site.data.capabilities %}
+    {% if capability.id and capability.name and capability.number
+          and capability.title and capability.description
+          and capability.details_heading and capability.areas %}
+    <section
+        class="corporate-section capability-section{% if capability.id == 'enterprise-technology' %} technology-section{% endif %}"
+        id="{{ capability.id }}"
+        >
+        <div class="corporate-container capability-grid">
+
+            <div class="capability-intro">
+                <p class="section-eyebrow">
+                    {{ capability.number | escape }} / {{ capability.name | upcase | escape }}
+                </p>
+
+                <h2>{{ capability.title | escape }}</h2>
+
+                <p>
+                    {{ capability.description | escape }}
+                </p>
+            </div>
+
+            <div class="capability-details">
+                <h3>{{ capability.details_heading | escape }}</h3>
+
+                <ul class="capability-list">
+                    {% for area in capability.areas %}
+                    <li>{{ area | escape }}</li>
+                    {% endfor %}
+                </ul>
+
+                <a class="corporate-text-link"
+                   href="/{{ capability.id }}/">
+                    Explore {{ capability.name | escape }}
+                    <span aria-hidden="true">→</span>
+                </a>
+            </div>
+
+        </div>
+    </section>
+    {% endif %}
+    {% endfor %}
+
+    <!-- INNOVATION AND RESEARCH -->
+    <section class="corporate-section research-section"
+             id="innovation-research">
+        <div class="corporate-container research-content">
+
+            <p class="section-eyebrow">03 / INNOVATION &amp; RESEARCH</p>
+
+            <h2>Exploring ideas. Developing what comes next.</h2>
+
+            <p>
+                Innovation and research are central to our long-term
+                direction. We seek to investigate emerging technologies,
+                explore new approaches to engineering and enterprise,
+                and translate useful research into practical applications.
+            </p>
+
+            <p>
+                Our ambition is to build a culture of continuous learning,
+                experimentation and knowledge development.
+            </p>
+
+            <a class="corporate-text-link" href="/innovation-research/">
+                Explore our research
+                <span aria-hidden="true">→</span>
+            </a>
+
+        </div>
+    </section>
+
+
+    <!-- OUR VENTURES -->
+    <section class="corporate-section ventures-section" id="ventures">
+        <div class="corporate-container">
+
+            <div class="section-heading">
+                <p class="section-eyebrow">THE ADASSA ECOSYSTEM</p>
+                <h2>Our ventures</h2>
+                <p>
+                    Our ventures extend the ADASSA vision into distinct
+                    areas of enterprise, learning and innovation.
+                </p>
+            </div>
+
+            <div class="ventures-grid">
+
+                {% for venture in site.data.ventures %}
+                {% if venture.show_on_homepage %}
+                <article class="venture-card">
+                    <div class="venture-number">
+                        {{ venture.number | escape }}
+                    </div>
+
+                    <h3>{{ venture.name | escape }}</h3>
+
+                    <p>{{ venture.description | escape }}</p>
+
+                    {% if venture.url and venture.url != "" %}
+                    <a
+                        href="{{ venture.url | escape }}"
+                        {% if venture.external %}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        {% endif %}
+                        >
+                        {{ venture.link_label | default: venture.name | escape }}
+                        <span aria-hidden="true">→</span>
+                    </a>
+                    {% elsif venture.status == "in_development" %}
+                    <span class="venture-status">In development</span>
+                    {% endif %}
+                </article>
+                {% endif %}
+                {% endfor %}
+
+            </div>
+
+            <p class="future-ventures">
+                More engineering, software and technology initiatives
+                will form part of the ADASSA ecosystem as it grows.
+            </p>
+
+            <a class="corporate-text-link" href="/ventures/">
+                Explore all ventures
+                <span aria-hidden="true">→</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- CORPORATE ENGAGEMENT -->
+    <section class="corporate-engagement">
+        <div class="corporate-container engagement-content">
+
+            <p class="section-eyebrow">LET'S BUILD THE FUTURE</p>
+
+            <h2>Have a challenge worth solving?</h2>
+
+            <p>
+                We welcome opportunities to connect, exchange ideas and
+                explore collaborations in engineering, technology and
+                innovation.
+            </p>
+
+            <a class="corporate-button engagement-button"
+               href="/contact">
+                Get in Touch
+            </a>
+
+        </div>
+    </section>
+
+</div>

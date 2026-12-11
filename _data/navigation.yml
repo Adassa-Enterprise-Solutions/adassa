@@ -1,0 +1,32 @@
+main:
+  - label: Home
+    url: /
+    show_in_footer: false
+
+  - label: About ADASSA
+    url: /about/
+    show_in_footer: true
+
+  - label: Engineering
+    url: /engineering/
+    show_in_footer: true
+
+  - label: Enterprise Technology
+    url: /enterprise-technology/
+    show_in_footer: true
+
+  - label: Innovation & Research
+    url: /innovation-research/
+    show_in_footer: true
+
+  - label: Our Ventures
+    url: /ventures/
+    show_in_footer: true
+
+  - label: News & Insights
+    url: /blog
+    show_in_footer: false
+
+  - label: Contact
+    url: /contact
+    show_in_footer: false

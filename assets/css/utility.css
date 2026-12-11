@@ -5,10 +5,6 @@
 }
 
 
-.active {
-    color: var(--theme-color)!important;
-}
-
 .ml-2 {
     margin-left: 2rem;
 }

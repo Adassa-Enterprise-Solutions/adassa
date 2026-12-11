@@ -1,7 +1,7 @@
 # ADASSA Website
 ## Development Backlog
 
-**Document status:** Initial development plan
+**Document status:** Active development backlog — Phase 2 complete
 
 **Project:** ADASSA Website
 
@@ -9,7 +9,7 @@
 
 **Backlog date:** 10 December 2026
 
-**Working branch:** feature/phase-1-project-foundation
+**Working branch:** feature/phase-2-corporate-foundation
 
 ---
 
@@ -136,9 +136,15 @@ Each backlog item should be considered complete only when its acceptance criteri
 
 **Priority:** P0/P1
 
+**Status:** COMPLETE — 10 December 2026
+
 **Objective:** Establish the corporate website structure without prematurely implementing optional application functionality.
 
+**Completion record:** Corporate metadata and SEO foundations, navigation, reusable layouts, structured website data and the five dedicated corporate pages have been implemented and validated. Desktop and mobile presentation has been visually reviewed and approved. Existing blog, article, contact and legal pages have been retained and checked.
+
 ### Task 2.1 — Review and refine website configuration
+
+**Status:** Complete
 
 **Scope:**
 - Review `_config.yml`.
@@ -156,6 +162,8 @@ Each backlog item should be considered complete only when its acceptance criteri
 - Existing public URLs are preserved or have an approved redirect plan.
 
 ### Task 2.2 — Establish corporate navigation
+
+**Status:** Complete
 
 **Scope:**
 Introduce the approved navigation:
@@ -178,6 +186,8 @@ Introduce the approved navigation:
 
 ### Task 2.3 — Establish reusable layouts
 
+**Status:** Complete
+
 **Scope:**
 - Review existing layouts.
 - Refine the default layout.
@@ -192,6 +202,8 @@ Introduce the approved navigation:
 - Layout changes do not introduce broken pages.
 
 ### Task 2.4 — Introduce structured website data
+
+**Status:** Complete
 
 **Scope:**
 Create and populate appropriate Jekyll data files:
@@ -208,6 +220,8 @@ Create and populate appropriate Jekyll data files:
 - Invalid or incomplete data does not silently create broken links.
 
 ### Task 2.5 — Establish corporate page structure
+
+**Status:** Complete
 
 **Scope:**
 Prepare the approved corporate destinations:

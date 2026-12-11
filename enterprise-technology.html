@@ -1,0 +1,47 @@
+---
+layout: corporate-page-layout
+title: Enterprise Technology
+description: Explore ADASSA Enterprise Solutions' focus on enterprise software, custom development, digital transformation and systems integration.
+permalink: /enterprise-technology/
+eyebrow: ENTERPRISE TECHNOLOGY
+intro: Technology that enables enterprise.
+capability_id: enterprise-technology
+---
+
+{% assign capability = site.data.capabilities | where: "id", page.capability_id | first %}
+
+{% if capability and capability.title and capability.description
+      and capability.details_heading and capability.areas %}
+
+<section class="corporate-detail-section">
+    <h2>{{ capability.title | escape }}</h2>
+    <p>{{ capability.description | escape }}</p>
+</section>
+
+<section class="capability-details corporate-detail-card">
+    <h2>{{ capability.details_heading | escape }}</h2>
+    <ul class="capability-list">
+        {% for area in capability.areas %}
+        <li>{{ area | escape }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+{% else %}
+<section class="corporate-detail-section">
+    <h2>Information being updated</h2>
+    <p>
+        Details about this area are currently being updated.
+        Please check back soon.
+    </p>
+</section>
+{% endif %}
+
+<section class="corporate-detail-section">
+    <h2>Technology with purpose</h2>
+    <p>
+        We are interested in digital systems that address organisational
+        needs, support effective processes and make information more
+        useful for decision-making.
+    </p>
+</section>

@@ -1,0 +1,47 @@
+---
+layout: corporate-page-layout
+title: Engineering
+description: Discover ADASSA Enterprise Solutions' engineering approach, technical analysis, systems thinking and practical problem-solving.
+permalink: /engineering/
+eyebrow: ENGINEERING
+intro: Engineering thinking for real-world challenges.
+capability_id: engineering
+---
+
+{% assign capability = site.data.capabilities | where: "id", page.capability_id | first %}
+
+{% if capability and capability.title and capability.description
+      and capability.details_heading and capability.areas %}
+
+<section class="corporate-detail-section">
+    <h2>{{ capability.title | escape }}</h2>
+    <p>{{ capability.description | escape }}</p>
+</section>
+
+<section class="capability-details corporate-detail-card">
+    <h2>{{ capability.details_heading | escape }}</h2>
+    <ul class="capability-list">
+        {% for area in capability.areas %}
+        <li>{{ area | escape }}</li>
+        {% endfor %}
+    </ul>
+</section>
+
+{% else %}
+<section class="corporate-detail-section">
+    <h2>Information being updated</h2>
+    <p>
+        Details about this area are currently being updated.
+        Please check back soon.
+    </p>
+</section>
+{% endif %}
+
+<section class="corporate-detail-section">
+    <h2>Practical engineering</h2>
+    <p>
+        Our engineering direction emphasises structured analysis,
+        systems thinking and the application of appropriate technical
+        methods to practical challenges.
+    </p>
+</section>

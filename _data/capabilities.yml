@@ -1,0 +1,29 @@
+- id: engineering
+  number: "01"
+  name: Engineering
+  title: Engineering thinking for real-world challenges.
+  description: >-
+    We apply structured engineering principles, technical
+    analysis and problem-solving to the development of
+    practical solutions.
+  details_heading: Our engineering approach
+  areas:
+    - Engineering analysis and problem-solving
+    - Systems thinking and technical design
+    - Technology-supported engineering solutions
+    - Continuous improvement and innovation
+
+- id: enterprise-technology
+  number: "02"
+  name: Enterprise Technology
+  title: Technology that enables enterprise.
+  description: >-
+    We develop and explore software and digital systems
+    that help organisations manage information, improve
+    processes and support informed decision-making.
+  details_heading: Areas of focus
+  areas:
+    - Enterprise software and business systems
+    - Custom software development
+    - Digital transformation and automation
+    - Data management and systems integration
